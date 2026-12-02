@@ -1,0 +1,332 @@
+Summary for scooper-v1.4.jar
+Decompiled with CFR 0.152
+
+
+com.fasterxml.jackson.module.kotlin.KotlinAnnotationIntrospector
+----------------------------
+
+invoke(com.fasterxml.jackson.databind.introspect.AnnotatedMember )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.fasterxml.jackson.module.kotlin.KotlinNamesAnnotationIntrospector
+----------------------------
+
+invoke(com.fasterxml.jackson.databind.introspect.AnnotatedConstructor )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.fasterxml.jackson.databind.deser.std.BaseNodeDeserializer
+----------------------------
+
+updateObject(com.fasterxml.jackson.core.JsonParser com.fasterxml.jackson.databind.DeserializationContext com.fasterxml.jackson.databind.node.ObjectNode )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.fasterxml.jackson.databind.type.TypeFactory
+----------------------------
+
+constructSpecializedType(com.fasterxml.jackson.databind.JavaType java.lang.Class<?> )
+  Unable to fully structure code
+
+
+com.google.protobuf.CodedInputStreamReader
+----------------------------
+
+readMap(java.util.Map<K, V> com.google.protobuf.MapEntryLite$Metadata<K, V> com.google.protobuf.ExtensionRegistryLite )
+  Unable to fully structure code
+
+
+com.fasterxml.jackson.core.io.UTF8Writer
+----------------------------
+
+write(char[] int int )
+  Unable to fully structure code
+write(java.lang.String int int )
+  Unable to fully structure code
+
+
+kotlin.reflect.full.KClassifiers
+----------------------------
+
+createKotlinType(kotlin.reflect.jvm.internal.impl.descriptors.annotations.Annotations kotlin.reflect.jvm.internal.impl.types.TypeConstructor java.util.List<kotlin.reflect.KTypeProjection> boolean )
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.AnnotationConstructorCallerKt
+----------------------------
+
+invoke(java.lang.Object java.lang.reflect.Method java.lang.Object[] )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+kotlin.reflect.jvm.internal.KDeclarationContainerImpl
+----------------------------
+
+tryGetMethod(java.lang.Class<?> java.lang.String java.lang.Class<?>[] java.lang.Class<?> boolean )
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.KFunctionImpl
+----------------------------
+
+invoke()
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.impl.builtins.FunctionTypesKt
+----------------------------
+
+createFunctionType(kotlin.reflect.jvm.internal.impl.builtins.KotlinBuiltIns kotlin.reflect.jvm.internal.impl.descriptors.annotations.Annotations kotlin.reflect.jvm.internal.impl.types.KotlinType java.util.List<? extends kotlin.reflect.jvm.internal.impl.types.KotlinType> java.util.List<kotlin.reflect.jvm.internal.impl.name.Name> kotlin.reflect.jvm.internal.impl.types.KotlinType boolean )
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.impl.descriptors.NotFoundClasses
+----------------------------
+
+invoke(kotlin.reflect.jvm.internal.impl.descriptors.NotFoundClasses$ClassRequest )
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.impl.load.java.components.JavaAnnotationDescriptor
+----------------------------
+
+<init>(kotlin.reflect.jvm.internal.impl.load.java.lazy.LazyJavaResolverContext kotlin.reflect.jvm.internal.impl.load.java.structure.JavaAnnotation kotlin.reflect.jvm.internal.impl.name.FqName )
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.LazyJavaScope
+----------------------------
+
+resolveValueParameters(kotlin.reflect.jvm.internal.impl.load.java.lazy.LazyJavaResolverContext kotlin.reflect.jvm.internal.impl.descriptors.FunctionDescriptor java.util.List<? extends kotlin.reflect.jvm.internal.impl.load.java.structure.JavaValueParameter> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+kotlin.reflect.jvm.internal.impl.load.java.typeEnhancement.SignatureEnhancement
+----------------------------
+
+extractNullabilityTypeFromArgument(kotlin.reflect.jvm.internal.impl.descriptors.annotations.AnnotationDescriptor )
+  WARNING - bad return control flow
+enhanceSignature(D kotlin.reflect.jvm.internal.impl.load.java.lazy.LazyJavaResolverContext )
+  Unable to fully structure code
+  Could not resolve type clashes
+computeIndexedQualifiersForOverride()
+  Unable to fully structure code
+computeQualifiersForOverride(kotlin.reflect.jvm.internal.impl.types.KotlinType java.util.Collection<? extends kotlin.reflect.jvm.internal.impl.types.KotlinType> kotlin.reflect.jvm.internal.impl.load.java.typeEnhancement.JavaTypeQualifiers boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+kotlin.reflect.jvm.internal.impl.load.kotlin.JvmBuiltInsSettings
+----------------------------
+
+getConstructors(kotlin.reflect.jvm.internal.impl.descriptors.ClassDescriptor )
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.impl.renderer.DescriptorRendererImpl
+----------------------------
+
+renderAdditionalModifiers(kotlin.reflect.jvm.internal.impl.descriptors.FunctionDescriptor java.lang.StringBuilder )
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.impl.serialization.deserialization.AnnotationDeserializer
+----------------------------
+
+resolveValue(kotlin.reflect.jvm.internal.impl.types.KotlinType kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Annotation$Argument$Value kotlin.reflect.jvm.internal.impl.metadata.deserialization.NameResolver )
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.impl.serialization.deserialization.ClassDeserializer
+----------------------------
+
+createClass(kotlin.reflect.jvm.internal.impl.serialization.deserialization.ClassDeserializer$ClassKey )
+  Could not resolve type clashes
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.impl.serialization.deserialization.MemberDeserializer
+----------------------------
+
+loadProperty(kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property )
+  Unable to fully structure code
+  Could not resolve type clashes
+valueParameters(java.util.List<kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$ValueParameter> kotlin.reflect.jvm.internal.impl.protobuf.MessageLite kotlin.reflect.jvm.internal.impl.serialization.deserialization.AnnotatedCallableKind )
+  Unable to fully structure code
+
+
+kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.DeserializedMemberScope
+----------------------------
+
+computeFunctions(kotlin.reflect.jvm.internal.impl.name.Name )
+  Unable to fully structure code
+  Could not resolve type clashes
+computeProperties(kotlin.reflect.jvm.internal.impl.name.Name )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+kotlin.reflect.jvm.internal.impl.types.checker.TypeIntersector
+----------------------------
+
+intersectTypesWithoutIntersectionType(java.util.Set<? extends kotlin.reflect.jvm.internal.impl.types.SimpleType> )
+  Unable to fully structure code
+
+
+com.google.common.util.concurrent.Futures
+----------------------------
+
+setOneValue(int java.util.concurrent.Future<? extends V> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+run()
+  Loose catch block
+
+
+com.google.common.util.concurrent.Monitor
+----------------------------
+
+enterWhenUninterruptibly(com.google.common.util.concurrent.Monitor$Guard long java.util.concurrent.TimeUnit )
+  Loose catch block
+
+
+org.mortbay.io.nio.SelectorManager
+----------------------------
+
+doSelect()
+  Unable to fully structure code
+
+
+org.mortbay.jetty.HttpConnection
+----------------------------
+
+handle()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Missing node tying up JSR block
+
+
+org.mortbay.jetty.security.HTAccessHandler
+----------------------------
+
+getUserCode(java.lang.String )
+  Loose catch block
+getUserGroups(java.lang.String )
+  Loose catch block
+
+
+org.mortbay.jetty.servlet.DefaultServlet
+----------------------------
+
+destroy()
+  Loose catch block
+
+
+org.mortbay.jetty.servlet.ServletHandler
+----------------------------
+
+handle(java.lang.String javax.servlet.http.HttpServletRequest javax.servlet.http.HttpServletResponse int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [3[CATCHBLOCK]], but top level block is 1[TRYBLOCK]
+
+
+org.mortbay.jetty.servlet.ServletHolder
+----------------------------
+
+initServlet()
+  Loose catch block
+
+
+kotlin.collections.SlidingWindowKt
+----------------------------
+
+doResume(java.lang.Object java.lang.Throwable )
+  Unable to fully structure code
+
+
+kotlin.io.FilesKt__UtilsKt
+----------------------------
+
+normalize$FilesKt__UtilsKt(java.util.List<? extends java.io.File> )
+  Could not resolve type clashes
+  Unable to fully structure code
+
+
+kotlin.sequences.SequencesKt___SequencesKt
+----------------------------
+
+doResume(java.lang.Object java.lang.Throwable )
+  Unable to fully structure code
+
+
+kotlin.text.DelimitedRangesSequence
+----------------------------
+
+calcNext()
+  Unable to fully structure code
+
+
+org.apache.xmlbeans.impl.common.XmlWhitespace
+----------------------------
+
+collapse(java.lang.String int )
+  Unable to fully structure code
+
+
+org.apache.xmlbeans.impl.schema.SchemaTypeSystemCompiler
+----------------------------
+
+generateTypes(org.apache.xmlbeans.SchemaTypeSystem org.apache.xmlbeans.Filer org.apache.xmlbeans.XmlOptions )
+  Loose catch block
+
+
+org.apache.xmlbeans.impl.schema.SchemaTypeSystemImpl
+----------------------------
+
+crackPointer(java.io.InputStream )
+  Loose catch block
+
+
+org.apache.xmlbeans.impl.schema.StscSimpleTypeResolver
+----------------------------
+
+resolveFacets(org.apache.xmlbeans.impl.schema.SchemaTypeImpl org.apache.xmlbeans.XmlObject org.apache.xmlbeans.impl.schema.SchemaTypeImpl )
+  Unable to fully structure code
+
+
+org.apache.xmlbeans.impl.store.CharUtil
+----------------------------
+
+saveChars(java.lang.Object int int java.lang.Object int int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.apache.xmlbeans.impl.store.Cursor
+----------------------------
+
+isDomFragment()
+  Unable to fully structure code
+
+
+org.apache.xmlbeans.impl.store.Xobj
+----------------------------
+
+copyNode(org.apache.xmlbeans.impl.store.Locale )
+  Unable to fully structure code
+
+
+org.apache.xmlbeans.impl.tool.SchemaImportResolver
+----------------------------
+
+resolveImports(org.apache.xmlbeans.impl.tool.SchemaImportResolver$SchemaResource[] )
+  Unable to fully structure code
+
+
+org.mortbay.servlet.CGI
+----------------------------
+
+exec(java.io.File java.lang.String javax.servlet.http.HttpServletRequest javax.servlet.http.HttpServletResponse )
+  Loose catch block

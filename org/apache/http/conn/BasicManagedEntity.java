@@ -1,0 +1,136 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package org.apache.http.conn;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.OutputStream;
+import org.apache.http.HttpEntity;
+import org.apache.http.annotation.NotThreadSafe;
+import org.apache.http.conn.ConnectionReleaseTrigger;
+import org.apache.http.conn.EofSensorInputStream;
+import org.apache.http.conn.EofSensorWatcher;
+import org.apache.http.conn.ManagedClientConnection;
+import org.apache.http.entity.HttpEntityWrapper;
+
+@NotThreadSafe
+public class BasicManagedEntity
+extends HttpEntityWrapper
+implements ConnectionReleaseTrigger,
+EofSensorWatcher {
+    protected ManagedClientConnection managedConn;
+    protected final boolean attemptReuse;
+
+    public BasicManagedEntity(HttpEntity entity, ManagedClientConnection conn, boolean reuse) {
+        super(entity);
+        if (conn == null) {
+            throw new IllegalArgumentException("Connection may not be null.");
+        }
+        this.managedConn = conn;
+        this.attemptReuse = reuse;
+    }
+
+    public boolean isRepeatable() {
+        return false;
+    }
+
+    public InputStream getContent() throws IOException {
+        return new EofSensorInputStream(this.wrappedEntity.getContent(), this);
+    }
+
+    /*
+     * WARNING - Removed try catching itself - possible behaviour change.
+     */
+    public void consumeContent() throws IOException {
+        if (this.managedConn == null) {
+            return;
+        }
+        try {
+            if (this.attemptReuse) {
+                this.wrappedEntity.consumeContent();
+                this.managedConn.markReusable();
+            }
+        }
+        finally {
+            this.releaseManagedConnection();
+        }
+    }
+
+    public void writeTo(OutputStream outstream) throws IOException {
+        super.writeTo(outstream);
+        this.consumeContent();
+    }
+
+    public void releaseConnection() throws IOException {
+        this.consumeContent();
+    }
+
+    /*
+     * WARNING - Removed try catching itself - possible behaviour change.
+     */
+    public void abortConnection() throws IOException {
+        if (this.managedConn != null) {
+            try {
+                this.managedConn.abortConnection();
+            }
+            finally {
+                this.managedConn = null;
+            }
+        }
+    }
+
+    /*
+     * WARNING - Removed try catching itself - possible behaviour change.
+     */
+    public boolean eofDetected(InputStream wrapped) throws IOException {
+        try {
+            if (this.attemptReuse && this.managedConn != null) {
+                wrapped.close();
+                this.managedConn.markReusable();
+            }
+        }
+        finally {
+            this.releaseManagedConnection();
+        }
+        return false;
+    }
+
+    /*
+     * WARNING - Removed try catching itself - possible behaviour change.
+     */
+    public boolean streamClosed(InputStream wrapped) throws IOException {
+        try {
+            if (this.attemptReuse && this.managedConn != null) {
+                wrapped.close();
+                this.managedConn.markReusable();
+            }
+        }
+        finally {
+            this.releaseManagedConnection();
+        }
+        return false;
+    }
+
+    public boolean streamAbort(InputStream wrapped) throws IOException {
+        if (this.managedConn != null) {
+            this.managedConn.abortConnection();
+        }
+        return false;
+    }
+
+    /*
+     * WARNING - Removed try catching itself - possible behaviour change.
+     */
+    protected void releaseManagedConnection() throws IOException {
+        if (this.managedConn != null) {
+            try {
+                this.managedConn.releaseConnection();
+            }
+            finally {
+                this.managedConn = null;
+            }
+        }
+    }
+}
+

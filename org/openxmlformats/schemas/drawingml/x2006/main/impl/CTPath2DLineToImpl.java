@@ -1,0 +1,66 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package org.openxmlformats.schemas.drawingml.x2006.main.impl;
+
+import javax.xml.namespace.QName;
+import org.apache.xmlbeans.SchemaType;
+import org.apache.xmlbeans.impl.values.XmlComplexContentImpl;
+import org.openxmlformats.schemas.drawingml.x2006.main.CTAdjPoint2D;
+import org.openxmlformats.schemas.drawingml.x2006.main.CTPath2DLineTo;
+
+public class CTPath2DLineToImpl
+extends XmlComplexContentImpl
+implements CTPath2DLineTo {
+    private static final QName PT$0 = new QName("http://schemas.openxmlformats.org/drawingml/2006/main", "pt");
+
+    public CTPath2DLineToImpl(SchemaType schemaType) {
+        super(schemaType);
+    }
+
+    /*
+     * WARNING - Removed try catching itself - possible behaviour change.
+     */
+    public CTAdjPoint2D getPt() {
+        Object object = this.monitor();
+        synchronized (object) {
+            this.check_orphaned();
+            CTAdjPoint2D cTAdjPoint2D = null;
+            cTAdjPoint2D = (CTAdjPoint2D)((Object)this.get_store().find_element_user(PT$0, 0));
+            if (cTAdjPoint2D == null) {
+                return null;
+            }
+            return cTAdjPoint2D;
+        }
+    }
+
+    /*
+     * WARNING - Removed try catching itself - possible behaviour change.
+     */
+    public void setPt(CTAdjPoint2D cTAdjPoint2D) {
+        Object object = this.monitor();
+        synchronized (object) {
+            this.check_orphaned();
+            CTAdjPoint2D cTAdjPoint2D2 = null;
+            cTAdjPoint2D2 = (CTAdjPoint2D)((Object)this.get_store().find_element_user(PT$0, 0));
+            if (cTAdjPoint2D2 == null) {
+                cTAdjPoint2D2 = (CTAdjPoint2D)((Object)this.get_store().add_element_user(PT$0));
+            }
+            cTAdjPoint2D2.set(cTAdjPoint2D);
+        }
+    }
+
+    /*
+     * WARNING - Removed try catching itself - possible behaviour change.
+     */
+    public CTAdjPoint2D addNewPt() {
+        Object object = this.monitor();
+        synchronized (object) {
+            this.check_orphaned();
+            CTAdjPoint2D cTAdjPoint2D = null;
+            cTAdjPoint2D = (CTAdjPoint2D)((Object)this.get_store().add_element_user(PT$0));
+            return cTAdjPoint2D;
+        }
+    }
+}
+

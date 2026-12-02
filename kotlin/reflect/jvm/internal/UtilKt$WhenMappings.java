@@ -1,0 +1,20 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package kotlin.reflect.jvm.internal;
+
+import kotlin.Metadata;
+import kotlin.reflect.jvm.internal.impl.load.kotlin.header.KotlinClassHeader;
+
+@Metadata(mv={1, 1, 10}, bv={1, 0, 2}, k=3)
+public final class UtilKt$WhenMappings {
+    public static final /* synthetic */ int[] $EnumSwitchMapping$0;
+
+    static {
+        $EnumSwitchMapping$0 = new int[KotlinClassHeader.Kind.values().length];
+        UtilKt$WhenMappings.$EnumSwitchMapping$0[KotlinClassHeader.Kind.FILE_FACADE.ordinal()] = 1;
+        UtilKt$WhenMappings.$EnumSwitchMapping$0[KotlinClassHeader.Kind.MULTIFILE_CLASS_PART.ordinal()] = 2;
+        UtilKt$WhenMappings.$EnumSwitchMapping$0[KotlinClassHeader.Kind.MULTIFILE_CLASS.ordinal()] = 3;
+    }
+}
+

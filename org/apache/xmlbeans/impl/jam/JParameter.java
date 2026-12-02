@@ -1,0 +1,13 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package org.apache.xmlbeans.impl.jam;
+
+import org.apache.xmlbeans.impl.jam.JAnnotatedElement;
+import org.apache.xmlbeans.impl.jam.JClass;
+
+public interface JParameter
+extends JAnnotatedElement {
+    public JClass getType();
+}
+

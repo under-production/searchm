@@ -1,0 +1,180 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  org.openxmlformats.schemas.drawingml.x2006.main.CTColorSchemeList
+ *  org.openxmlformats.schemas.drawingml.x2006.main.CTCustomColorList
+ *  org.openxmlformats.schemas.drawingml.x2006.main.CTObjectStyleDefaults
+ *  org.openxmlformats.schemas.drawingml.x2006.main.CTOfficeArtExtensionList
+ */
+package org.openxmlformats.schemas.drawingml.x2006.main;
+
+import java.io.File;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.Reader;
+import java.net.URL;
+import javax.xml.stream.XMLStreamReader;
+import org.apache.xmlbeans.SchemaType;
+import org.apache.xmlbeans.XmlBeans;
+import org.apache.xmlbeans.XmlException;
+import org.apache.xmlbeans.XmlObject;
+import org.apache.xmlbeans.XmlOptions;
+import org.apache.xmlbeans.XmlString;
+import org.apache.xmlbeans.xml.stream.XMLInputStream;
+import org.apache.xmlbeans.xml.stream.XMLStreamException;
+import org.openxmlformats.schemas.drawingml.x2006.main.CTBaseStyles;
+import org.openxmlformats.schemas.drawingml.x2006.main.CTColorSchemeList;
+import org.openxmlformats.schemas.drawingml.x2006.main.CTCustomColorList;
+import org.openxmlformats.schemas.drawingml.x2006.main.CTObjectStyleDefaults;
+import org.openxmlformats.schemas.drawingml.x2006.main.CTOfficeArtExtensionList;
+import org.w3c.dom.Node;
+
+public interface CTOfficeStyleSheet
+extends XmlObject {
+    public static final SchemaType type = (SchemaType)XmlBeans.typeSystemForClassLoader(CTOfficeStyleSheet.class.getClassLoader(), "schemaorg_apache_xmlbeans.system.sE130CAA0A01A7CDE5A2B4FEB8B311707").resolveHandle("ctofficestylesheetce25type");
+
+    public CTBaseStyles getThemeElements();
+
+    public void setThemeElements(CTBaseStyles var1);
+
+    public CTBaseStyles addNewThemeElements();
+
+    public CTObjectStyleDefaults getObjectDefaults();
+
+    public boolean isSetObjectDefaults();
+
+    public void setObjectDefaults(CTObjectStyleDefaults var1);
+
+    public CTObjectStyleDefaults addNewObjectDefaults();
+
+    public void unsetObjectDefaults();
+
+    public CTColorSchemeList getExtraClrSchemeLst();
+
+    public boolean isSetExtraClrSchemeLst();
+
+    public void setExtraClrSchemeLst(CTColorSchemeList var1);
+
+    public CTColorSchemeList addNewExtraClrSchemeLst();
+
+    public void unsetExtraClrSchemeLst();
+
+    public CTCustomColorList getCustClrLst();
+
+    public boolean isSetCustClrLst();
+
+    public void setCustClrLst(CTCustomColorList var1);
+
+    public CTCustomColorList addNewCustClrLst();
+
+    public void unsetCustClrLst();
+
+    public CTOfficeArtExtensionList getExtLst();
+
+    public boolean isSetExtLst();
+
+    public void setExtLst(CTOfficeArtExtensionList var1);
+
+    public CTOfficeArtExtensionList addNewExtLst();
+
+    public void unsetExtLst();
+
+    public String getName();
+
+    public XmlString xgetName();
+
+    public boolean isSetName();
+
+    public void setName(String var1);
+
+    public void xsetName(XmlString var1);
+
+    public void unsetName();
+
+    public static final class Factory {
+        public static CTOfficeStyleSheet newInstance() {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().newInstance(type, null);
+        }
+
+        public static CTOfficeStyleSheet newInstance(XmlOptions xmlOptions) {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().newInstance(type, xmlOptions);
+        }
+
+        public static CTOfficeStyleSheet parse(String string) throws XmlException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(string, type, null);
+        }
+
+        public static CTOfficeStyleSheet parse(String string, XmlOptions xmlOptions) throws XmlException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(string, type, xmlOptions);
+        }
+
+        public static CTOfficeStyleSheet parse(File file) throws XmlException, IOException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(file, type, null);
+        }
+
+        public static CTOfficeStyleSheet parse(File file, XmlOptions xmlOptions) throws XmlException, IOException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(file, type, xmlOptions);
+        }
+
+        public static CTOfficeStyleSheet parse(URL uRL) throws XmlException, IOException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(uRL, type, null);
+        }
+
+        public static CTOfficeStyleSheet parse(URL uRL, XmlOptions xmlOptions) throws XmlException, IOException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(uRL, type, xmlOptions);
+        }
+
+        public static CTOfficeStyleSheet parse(InputStream inputStream) throws XmlException, IOException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(inputStream, type, null);
+        }
+
+        public static CTOfficeStyleSheet parse(InputStream inputStream, XmlOptions xmlOptions) throws XmlException, IOException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(inputStream, type, xmlOptions);
+        }
+
+        public static CTOfficeStyleSheet parse(Reader reader) throws XmlException, IOException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(reader, type, null);
+        }
+
+        public static CTOfficeStyleSheet parse(Reader reader, XmlOptions xmlOptions) throws XmlException, IOException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(reader, type, xmlOptions);
+        }
+
+        public static CTOfficeStyleSheet parse(XMLStreamReader xMLStreamReader) throws XmlException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(xMLStreamReader, type, null);
+        }
+
+        public static CTOfficeStyleSheet parse(XMLStreamReader xMLStreamReader, XmlOptions xmlOptions) throws XmlException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(xMLStreamReader, type, xmlOptions);
+        }
+
+        public static CTOfficeStyleSheet parse(Node node) throws XmlException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(node, type, null);
+        }
+
+        public static CTOfficeStyleSheet parse(Node node, XmlOptions xmlOptions) throws XmlException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(node, type, xmlOptions);
+        }
+
+        public static CTOfficeStyleSheet parse(XMLInputStream xMLInputStream) throws XmlException, XMLStreamException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(xMLInputStream, type, null);
+        }
+
+        public static CTOfficeStyleSheet parse(XMLInputStream xMLInputStream, XmlOptions xmlOptions) throws XmlException, XMLStreamException {
+            return (CTOfficeStyleSheet)XmlBeans.getContextTypeLoader().parse(xMLInputStream, type, xmlOptions);
+        }
+
+        public static XMLInputStream newValidatingXMLInputStream(XMLInputStream xMLInputStream) throws XmlException, XMLStreamException {
+            return XmlBeans.getContextTypeLoader().newValidatingXMLInputStream(xMLInputStream, type, null);
+        }
+
+        public static XMLInputStream newValidatingXMLInputStream(XMLInputStream xMLInputStream, XmlOptions xmlOptions) throws XmlException, XMLStreamException {
+            return XmlBeans.getContextTypeLoader().newValidatingXMLInputStream(xMLInputStream, type, xmlOptions);
+        }
+
+        private Factory() {
+        }
+    }
+}
+

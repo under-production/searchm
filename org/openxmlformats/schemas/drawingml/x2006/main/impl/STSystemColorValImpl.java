@@ -1,0 +1,21 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package org.openxmlformats.schemas.drawingml.x2006.main.impl;
+
+import org.apache.xmlbeans.SchemaType;
+import org.apache.xmlbeans.impl.values.JavaStringEnumerationHolderEx;
+import org.openxmlformats.schemas.drawingml.x2006.main.STSystemColorVal;
+
+public class STSystemColorValImpl
+extends JavaStringEnumerationHolderEx
+implements STSystemColorVal {
+    public STSystemColorValImpl(SchemaType schemaType) {
+        super(schemaType, false);
+    }
+
+    protected STSystemColorValImpl(SchemaType schemaType, boolean bl) {
+        super(schemaType, bl);
+    }
+}
+

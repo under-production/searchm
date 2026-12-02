@@ -1,0 +1,21 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package org.openxmlformats.schemas.drawingml.x2006.main.impl;
+
+import org.apache.xmlbeans.SchemaType;
+import org.apache.xmlbeans.impl.values.JavaHexBinaryHolderEx;
+import org.openxmlformats.schemas.drawingml.x2006.main.STHexBinary3;
+
+public class STHexBinary3Impl
+extends JavaHexBinaryHolderEx
+implements STHexBinary3 {
+    public STHexBinary3Impl(SchemaType schemaType) {
+        super(schemaType, false);
+    }
+
+    protected STHexBinary3Impl(SchemaType schemaType, boolean bl) {
+        super(schemaType, bl);
+    }
+}
+
